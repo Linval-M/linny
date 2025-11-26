@@ -1,0 +1,47 @@
+
+<html>
+<head>
+    <title>Login Form</title>
+</head>
+<body>
+ <div class = "login" >
+ <h2>login</h2>
+ <form id ="loginForm">
+ <label for="username">username<label>
+ <input type="text" id= "username" name ="username" placeholder="enter name" >
+ <br>
+ <label for="password">password<label>
+ <input type="text" id="username" name ="username" placeholder="enter name" >
+ 
+ 
+ <br>
+ 
+        <div class="buttons" >
+        <button type = "button" onclick="clear()">Clear</button>
+        <button class = "submit" onclick="validateForm()">Login</button>
+        </div>
+ </div>
+</form>
+<script>
+       Const username="linval",password="lee"
+	   
+	   
+    Function clear() {
+       let Document.getElementById("username").value="";
+       let Document.getElementById("password").value="";
+    }
+
+    Function validateForm() {
+        Const username = document.getElementById("username").value;
+        Const password = document.getElementById("password").value;
+
+        If (username === "", password ==="") {
+            alert("Please fill in both fields.");
+        } else {
+            alert("Login successful!"); // Replace this with actual login logic
+        }
+    }
+</script>
+
+</body>
+</html>
